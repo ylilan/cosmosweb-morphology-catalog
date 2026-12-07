@@ -18,9 +18,7 @@ For each filter, the release includes:
 - BIC and reduced chi-square diagnostics;
 - non-parametric morphology measurements from `statmorph`;
 - photometric SNR values adopted from the COSMOS2025 parent catalog for convenient quality selection.
-
-The morphology catalog itself is **not restricted by an SNR cut**. In the accompanying paper, SNR > 10 is used as a conservative selection for several illustrative analyses, rather than as a sharp validity threshold for the released measurements.
-
+  
 ## Repository contents
 
 ```text
