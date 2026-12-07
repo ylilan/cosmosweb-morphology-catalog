@@ -29,7 +29,7 @@ The morphology catalog itself is **not restricted by an SNR cut**. In the accomp
 ├── catalog_columns.md
 ├── catalog_quickstart.ipynb
 ├── data/
-│   └── cosmosweb_morphology_v1.0.fits
+│   └── cosmosweb_morphology_v1.1.fits
 └── paper/
     └── cosmos_web_morphology_catalog.pdf
 ```
@@ -148,11 +148,11 @@ Please consult the accompanying paper before using the catalog for quantitative 
 
 ## Data release
 
-**Catalog:** `cosmosweb_morphology_v1.0.fits`
+**Catalog:** `cosmosweb_morphology_v1.1.fits`
 
-**Catalog download:** _add public release / DOI link here_
+**Catalog download:** _add public release / DOI link here_ (to be added)
 
-**Paper:** _add ADS / arXiv / journal link here_
+**Paper:** _add ADS / arXiv / journal link here_ (to be added)
 
 ## Citation
 
