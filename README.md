@@ -144,7 +144,7 @@ Please consult the accompanying paper before using the catalog for quantitative 
 
 ## Data 
 
-**Catalog download:** https://cosmos2025.iap.fr/catalog.html 
+**Catalog download:** https://cosmos2025.iap.fr/catalog.html or https://drive.google.com/file/d/1K_2Q8nV4laL_3gjww1EvpoUSQY4Sxxzd/view?usp=sharing
 
 **Paper:** https://arxiv.org/abs/2606.14869
 
